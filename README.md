@@ -169,11 +169,13 @@ Sửa mốc thời gian thì nhớ cập nhật **cả** `cfp.html` (bảng Impo
 
 | Tệp | Kích thước | Nguồn gốc |
 |---|---|---|
+| `assets/img/speaker-thuy.jpg` | 440×330 | ảnh phát biểu 611×501, cắt quanh khuôn mặt (x 146–586, y 0–330) |
+| `assets/img/speaker-kim.jpg` | 900×675 | ảnh dọc 960×1440, cắt 4:3 (y 150–870) rồi thu về 900 |
 | `assets/img/speaker-borromeo.jpg` | 900×675 | `RHB-1200x1500.jpg` — ảnh dọc, cắt 4:3 chừa khoảng đầu 12% |
 | `assets/img/speaker-nantha.jpg` | 580×435 | `Dr-Nantha-4-…jpg` — ảnh ngang toàn thân, cắt quanh trục thân (x≈616) |
 
-Ảnh gốc của thầy Nantha chỉ 1217×638 nên bản cắt hơi mềm trên màn hình retina — nếu xin được bản
-độ phân giải cao hơn thì nên thay.
+Ảnh gốc của thầy Nantha chỉ 1217×638, ảnh của TS Thủy chỉ 611×501, nên hai bản cắt này hơi mềm
+trên màn hình retina — nếu xin được bản độ phân giải cao hơn thì nên thay.
 
 Muốn thay ảnh khác: cắt sẵn về 4:3 là xong. Nếu buộc phải dùng ảnh khác tỷ lệ, đặt điểm neo ở
 `.speaker__portrait img.pf-head` / `.pf-figure` trong `style.css` (mục 12). Khi **thiếu tệp ảnh**,
