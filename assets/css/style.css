@@ -515,9 +515,6 @@ strong{color:var(--tx);font-weight:600}
 .prog__row--key .prog__time{color:var(--cyan)}
 .prog__row--break{background:rgba(148,175,214,.035)}
 .prog__row--break .prog__what h3{color:var(--tx-2);font-weight:500}
-.prog__row--close .prog__what h3{
-  background:var(--grad-aurora);-webkit-background-clip:text;background-clip:text;color:transparent;
-}
 
 /* ---------- 13b. Parallel sessions ---------- */
 .par{
